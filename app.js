@@ -304,6 +304,9 @@
     renderPanel();
     setHash();
 
+    var activeChip = el.prompts.querySelector('.chip[aria-selected="true"]');
+    if (activeChip && activeChip.scrollIntoView) activeChip.scrollIntoView({ block: 'nearest', inline: 'center' });
+
     el.copyBtn.addEventListener('click', copyPrompt);
     el.resetBtn.addEventListener('click', resetFields);
 
