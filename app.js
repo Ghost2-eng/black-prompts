@@ -191,6 +191,8 @@
     renderPrompts();
     renderPanel();
     setHash();
+    var secBtn = el.sections.querySelector('[data-section="' + sec.id + '"]');
+    if (secBtn && secBtn.scrollIntoView) secBtn.scrollIntoView({ block: 'nearest', inline: 'center' });
   }
 
   function selectPrompt(id) {
@@ -200,6 +202,8 @@
     renderPrompts();
     renderPanel();
     setHash();
+    var chip = el.prompts.querySelector('[data-prompt="' + p.id + '"]');
+    if (chip && chip.scrollIntoView) chip.scrollIntoView({ block: 'nearest', inline: 'center' });
     if (window.innerWidth <= 860) {
       var panel = document.querySelector('.panel');
       if (panel && panel.getBoundingClientRect().top < 0) {
