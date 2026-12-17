@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مكتبة برومبتات BLack</title>
+<meta name="description" content="مكتبة برومبتات جاهزة بالعربي: يوتيوب وميثوس، خدمة CV، تصميم وموشن، ترجمة وتحرير، سوشيال. املأ الحقول، شوف المعاينة، وانسخ البرومبت بضغطة واحدة.">
+<meta name="theme-color" content="#0A0A0C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A0A0C'/%3E%3Cpath d='M9 8h6.5a4.5 4.5 0 0 1 0 9H9z' fill='%23C8A13A'/%3E%3Cpath d='M9 17h7a4 4 0 0 1 0 8H9z' fill='%23C8A13A' opacity='.55'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<div class="watermark" aria-hidden="true">Made By BLack</div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">B</span>
+    <div class="brand-text">
+      <h1>مكتبة البرومبتات</h1>
+      <p>اختار القسم، املأ الحقول، وانسخ البرومبت جاهز.</p>
+    </div>
+  </div>
+  <div class="topbar-meta" id="counter" aria-live="polite"></div>
+</header>
+
+<main class="layout">
+  <nav class="sections" id="sections" aria-label="أقسام المكتبة"></nav>
+
+  <section class="workspace">
+    <div class="prompts-bar">
+      <div class="prompts" id="prompts" role="tablist" aria-label="برومبتات القسم"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head">
+        <div>
+          <h2 id="promptTitle">—</h2>
+          <p id="promptHint">—</p>
+        </div>
+        <button type="button" class="ghost-btn" id="resetBtn" title="رجّع الحقول لأصلها">رجّع الحقول</button>
+      </div>
+
+      <div class="panel-body">
+        <form class="fields" id="fields" autocomplete="off"></form>
+
+        <div class="preview">
+          <div class="preview-head">
+            <span class="preview-title">المعاينة</span>
+            <span class="preview-len" id="previewLen"></span>
+          </div>
+          <pre class="preview-text" id="previewText" dir="rtl"></pre>
+        </div>
+      </div>
+
+      <button type="button" class="copy-btn" id="copyBtn">
+        <span class="copy-label">انسخ البرومبت</span>
+        <span class="copy-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </span>
+      </button>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite">اتنسخ ✓</div>
+
+<script src="prompts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
