@@ -460,7 +460,20 @@ body{
   .prompts{flex-wrap:nowrap}
   .prompts-bar{margin-bottom:12px}
   .preview-text{font-size:13px;line-height:1.95;padding:12px}
-  .copy-btn{font-size:15px;padding:13px 16px;position:sticky;bottom:10px;z-index:6}
+  body{padding-bottom:82px}
+  .copy-btn{
+    position:fixed;
+    inset-inline:0;
+    bottom:0;
+    margin:0;
+    z-index:40;
+    font-size:15px;
+    padding:14px 16px 18px;
+    border-radius:0;
+    border-inline:none;
+    border-bottom:none;
+    box-shadow:0 -14px 30px rgba(0,0,0,.62);
+  }
   .field input,.field textarea,.field select{font-size:14px}
   .toast{bottom:16px;font-size:12.5px}
 }
